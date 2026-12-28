@@ -23,8 +23,8 @@ export default function Hero() {
           </div>
           <div className="hero-visual">
             <img
-              src="https://images.unsplash.com/photo-1544126592-807ade215a0b?q=80&w=1200&auto=format&fit=crop"
-              alt="Bebé sorridente"
+              src="/images/albuns-bebe-capa.jpg"
+              alt="10 Álbuns de Memórias do Bebé"
               loading="eager"
             />
           </div>
