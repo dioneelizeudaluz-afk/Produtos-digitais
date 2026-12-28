@@ -18,7 +18,7 @@ const NAMES = [
   'André Ribeiro'
 ];
 
-const INTERVAL = 13000;
+const INTERVAL = 19000;
 const VISIBLE_TIME = 6000;
 
 export default function SocialProofToast() {
