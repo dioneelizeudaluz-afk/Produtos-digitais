@@ -16,7 +16,11 @@ export default function Hero() {
             <img
               src="/images/albuns-bebe-capa.jpg"
               alt="10 Álbuns de Memórias do Bebé"
+              width="1536"
+              height="1024"
               loading="eager"
+              decoding="async"
+              fetchpriority="high"
             />
           </div>
           <div className="hero-price-pill">
