@@ -13,9 +13,9 @@ export default function EmotionalSection() {
           Com estes álbuns, cada fotografia ganha um lugar especial. Pode imprimir, colar, escrever e folhear. Um livro feito por si, com a história do seu bebé.
         </p>
         <div className="emotional-photos">
-          <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?q=80&w=600&auto=format&fit=crop" alt="Bebé" loading="lazy" />
-          <img src="https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?q=80&w=600&auto=format&fit=crop" alt="Família" loading="lazy" />
-          <img src="https://images.unsplash.com/photo-1519340241574-2cec6aef0c01?q=80&w=600&auto=format&fit=crop" alt="Momentos" loading="lazy" />
+          <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?q=80&w=500&auto=format&fit=crop" alt="Bebé" width="500" height="333" loading="lazy" decoding="async" />
+          <img src="https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?q=80&w=500&auto=format&fit=crop" alt="Família" width="500" height="333" loading="lazy" decoding="async" />
+          <img src="https://images.unsplash.com/photo-1519340241574-2cec6aef0c01?q=80&w=500&auto=format&fit=crop" alt="Momentos" width="500" height="333" loading="lazy" decoding="async" />
         </div>
       </div>
     </section>
