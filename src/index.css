@@ -56,7 +56,6 @@ img { max-width: 100%; display: block; }
 .btn-lg { padding: 18px 38px; font-size: 17px; }
 .btn-full { width: 100%; }
 
-/* ===== Hero em coluna única ===== */
 .hero {
   background:
     radial-gradient(circle at 10% 15%, #FFF6DC 0%, transparent 40%),
@@ -144,7 +143,6 @@ img { max-width: 100%; display: block; }
   .hero-subtitle { font-size: 19px; }
 }
 
-/* ===== Restantes secções ===== */
 .section-head { text-align: center; margin-bottom: 36px; }
 .eyebrow {
   display: inline-block;
@@ -572,7 +570,6 @@ img { max-width: 100%; display: block; }
   color: #F5B700;
 }
 
-/* ===== Notificação de compra simulada ===== */
 .social-toast {
   position: fixed;
   left: 16px;
