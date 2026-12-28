@@ -19,7 +19,7 @@ export default function Hero() {
               width="1536"
               height="1024"
               loading="eager"
-              decoding="async"
+              decoding="sync"
               fetchpriority="high"
             />
           </div>
