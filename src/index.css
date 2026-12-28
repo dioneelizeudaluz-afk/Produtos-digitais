@@ -56,6 +56,7 @@ img { max-width: 100%; display: block; }
 .btn-lg { padding: 18px 38px; font-size: 17px; }
 .btn-full { width: 100%; }
 
+/* ===== Hero em coluna única ===== */
 .hero {
   background:
     radial-gradient(circle at 10% 15%, #FFF6DC 0%, transparent 40%),
@@ -63,6 +64,12 @@ img { max-width: 100%; display: block; }
     linear-gradient(180deg, #FFFFFF 0%, #FAFCFF 100%);
   padding: 40px 0 56px;
   position: relative;
+}
+.hero-single {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
 }
 .hero-badge {
   display: inline-flex;
@@ -79,32 +86,38 @@ img { max-width: 100%; display: block; }
   padding: 7px 16px;
   margin-bottom: 18px;
 }
-.hero-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 32px;
-  align-items: center;
-  text-align: center;
-}
 .hero-title {
   font-size: 36px;
   font-weight: 800;
   color: #0B1D45;
   margin-bottom: 16px;
   line-height: 1.08;
+  max-width: 760px;
 }
-.hero-title .hl-yellow {
-  color: #F5B700;
-  position: relative;
-  display: inline-block;
-}
+.hero-title .hl-yellow { color: #F5B700; display: inline-block; }
 .hero-title .hl-pink { color: #E85D8A; }
 .hero-subtitle {
   font-size: 17px;
   line-height: 1.55;
   color: #4A5670;
-  max-width: 560px;
+  max-width: 620px;
+  margin: 0 auto 28px;
+}
+.hero-visual {
+  position: relative;
+  width: 100%;
+  max-width: 640px;
   margin: 0 auto 26px;
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 30px 60px -20px rgba(11, 29, 69, 0.3), 0 12px 24px -12px rgba(11, 29, 69, 0.15);
+  background: #EAF4FB;
+  aspect-ratio: 3 / 2;
+}
+.hero-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 .hero-price-pill {
   display: inline-flex;
@@ -114,38 +127,24 @@ img { max-width: 100%; display: block; }
   border: 2px solid #E6ECF5;
   border-radius: 16px;
   padding: 10px 20px;
-  margin-bottom: 22px;
+  margin-bottom: 20px;
   box-shadow: 0 6px 16px -8px rgba(11, 29, 69, 0.15);
 }
 .hero-price-pill .price {
   font-family: 'Playfair Display', serif;
-  font-size: 28px;
+  font-size: 30px;
   font-weight: 800;
   color: #F5B700;
 }
 .hero-price-pill .note { font-size: 12px; color: #4A5670; font-weight: 600; }
 
-.hero-visual {
-  position: relative;
-  border-radius: 28px;
-  overflow: hidden;
-  box-shadow: 0 30px 60px -20px rgba(11, 29, 69, 0.3), 0 12px 24px -12px rgba(11, 29, 69, 0.15);
-  background: #EAF4FB;
-  aspect-ratio: 4 / 3;
-}
-.hero-visual img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
 @media (min-width: 768px) {
   .hero { padding: 56px 0 72px; }
-  .hero-grid { grid-template-columns: 1.05fr 1fr; gap: 44px; text-align: left; }
   .hero-title { font-size: 52px; }
-  .hero-subtitle { margin: 0 0 26px; font-size: 19px; }
+  .hero-subtitle { font-size: 19px; }
 }
 
+/* ===== Restantes secções ===== */
 .section-head { text-align: center; margin-bottom: 36px; }
 .eyebrow {
   display: inline-block;
@@ -192,7 +191,6 @@ img { max-width: 100%; display: block; }
   box-shadow: 0 18px 32px -14px rgba(11, 29, 69, 0.25);
 }
 
-/* ===== Cartão limpo de álbum (sem imagem) ===== */
 .album-plain {
   padding: 22px 14px 18px;
   display: flex;
