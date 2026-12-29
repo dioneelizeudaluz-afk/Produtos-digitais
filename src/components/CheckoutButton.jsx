@@ -1,4 +1,4 @@
-const CHECKOUT_URL = 'https://checkout.escalepay.com/4489924';
+const CHECKOUT_URL = 'https://checkout.escalepay.com/1770122';
 
 export default function CheckoutButton({ children, size = 'md', full = false }) {
   const sizeClass = size === 'lg' ? 'btn-lg' : size === 'sm' ? 'btn-sm' : 'btn-md';
