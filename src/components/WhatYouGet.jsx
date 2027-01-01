@@ -1,8 +1,8 @@
 const ITEMS = [
-  { icon: '📚', title: '10 álbuns diferentes', desc: 'Dez variedades de álbuns de bebé, cada uma com o seu estilo próprio.' },
-  { icon: '🖨️', title: 'Prontos para imprimir', desc: 'Modelos preparados para impressão, simples de usar em casa ou numa gráfica.' },
-  { icon: '🖼️', title: 'Espaços para fotografias', desc: 'Páginas pensadas para receber as fotografias e legendas dos momentos especiais.' },
-  { icon: '📖', title: 'Livros de recordações', desc: 'Monte os seus próprios livros e guarde as memórias do crescimento do seu bebé.' }
+  { icon: '📚', title: '10 modelos exclusivos', desc: 'Dez capas diferentes, cada uma com o seu tema e estilo.' },
+  { icon: '🖼️', title: 'Espaços para fotografias', desc: 'Páginas para colar as fotografias e registar cada momento.' },
+  { icon: '🖨️', title: 'Prontos a imprimir', desc: 'Ficheiros digitais preparados para imprimir em casa ou numa gráfica.' },
+  { icon: '📖', title: 'Monte o seu livro', desc: 'Imprima, preencha e crie o seu próprio álbum de recordações.' }
 ];
 
 export default function WhatYouGet() {
@@ -11,7 +11,7 @@ export default function WhatYouGet() {
       <div className="container">
         <div className="section-head">
           <span className="eyebrow">O que vai receber</span>
-          <h2 className="section-title">TUDO O QUE PRECISA PARA COMEÇAR A <span className="green">GUARDAR MEMÓRIAS</span></h2>
+          <h2 className="section-title">TUDO O QUE PRECISA PARA <span className="green">GUARDAR AS MEMÓRIAS</span></h2>
         </div>
         <div className="get-grid">
           {ITEMS.map((item, i) => (
