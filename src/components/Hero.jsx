@@ -7,10 +7,10 @@ export default function Hero() {
         <div className="hero-single">
           <p className="hero-badge">🔥 DESCONTO ESPECIAL SÓ HOJE!</p>
           <h1 className="hero-title">
-            10 ÁLBUNS DE <span className="hl-yellow">MEMÓRIAS</span> <span className="hl-pink">DO BEBÉ</span>
+            As primeiras memórias do seu bebé merecem um <span className="hl-yellow">lugar especial.</span>
           </h1>
           <p className="hero-subtitle">
-            Os primeiros momentos passam depressa. Guarde cada sorriso, descoberta e conquista em álbuns especiais que poderá recordar para sempre.
+            10 modelos exclusivos de álbuns para guardar os momentos mais importantes do seu bebé — prontos a imprimir e a montar em casa.
           </p>
           <div className="hero-visual">
             <img
@@ -28,7 +28,6 @@ export default function Hero() {
             <span className="price">1,99 €</span>
             <span className="note">Pagamento único</span>
           </div>
-          <p className="promo-line">Aproveite hoje por apenas <strong>1,99 €!</strong></p>
           <div>
             <CheckoutButton size="lg">QUERO OS MEUS 10 ÁLBUNS</CheckoutButton>
           </div>
