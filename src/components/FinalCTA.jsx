@@ -10,6 +10,7 @@ export default function FinalCTA() {
         <p className="final-sub">
           Não deixe que as primeiras fotografias fiquem esquecidas no telemóvel. Dê-lhes um lugar especial — num álbum feito por si, para guardar para sempre.
         </p>
+        <p className="promo-line">Hoje por apenas <strong>1,99 €!</strong></p>
         <CheckoutButton size="lg">QUERO OS MEUS 10 ÁLBUNS</CheckoutButton>
       </div>
     </section>
